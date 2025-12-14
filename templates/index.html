@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DevTools Dashboard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .app-card {
+      background-color: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .app-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .app-logo {
+      display: block;
+      margin: 0 auto 10px;
+      width: 60px;
+      height: 60px;
+      object-fit: contain;
+      border-radius: 50%;
+      border: 1px solid #ddd;
+      background-color: #fafafa;
+    }
+
+    h3 {
+      text-align: center;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    details {
+      margin-top: 10px;
+      background-color: #f4f4f4;
+      padding: 10px;
+      border-radius: 5px;
+    }
+
+    summary {
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    p {
+      margin: 5px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    a.button {
+      text-decoration: none;
+      color: white;
+      background-color: #e74c3c;
+      padding: 3px 8px;
+      border-radius: 5px;
+      font-size: 0.85em;
+    }
+
+    form {
+      margin-top: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    form input {
+      padding: 8px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    form button {
+      padding: 8px;
+      border-radius: 5px;
+      border: none;
+      background-color: #3498db;
+      color: white;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    form button:hover {
+      background-color: #2980b9;
+    }
+
+    .top-form {
+      max-width: 400px;
+      margin: 0 auto 30px auto;
+      background-color: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .top-form h2 {
+      text-align: center;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    /* Sub URL name styling */
+    .suburl-link {
+      text-decoration: none;
+      color: #3498db;
+      font-weight: bold;
+    }
+
+    .suburl-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🛠 DevTools Dashboard</h1>
+
+  <!-- Add New App -->
+  {% if is_admin %}
+  <div class="top-form">
+    <h2>Add New App</h2>
+    <form method="POST" action="/add_link">
+      <input type="text" name="name" placeholder="App Name" required>
+      <input type="text" name="logo" placeholder="Logo URL (optional)">
+      <button type="submit">Add App</button>
+    </form>
+  </div>
+  {% endif %}
+
+  <!-- Apps Grid -->
+  <div class="grid-container">
+    {% for link in links %}
+      {% set link_index = loop.index0 %}
+      <div class="app-card">
+        {% if link.logo %}
+          <img src="{{ link.logo }}" alt="{{ link.name }}" class="app-logo">
+        {% endif %}
+        <h3>{{ link.name }}</h3>
+
+        <!-- Sub URLs -->
+        <details>
+          <summary>Sub URLs</summary>
+          {% for sub in link.suburls %}
+            <p>
+              <a href="{{ sub.url }}" target="_blank" class="suburl-link">{{ sub.name }}</a>
+              {% if is_admin %}
+              <a class="button" href="/delete_suburl/{{ link_index }}/{{ loop.index0 }}">Delete</a>
+              {% endif %}
+            </p>
+          {% endfor %}
+        </details>
+
+        <!-- Add Sub URL Form -->
+        {% if is_admin %}
+        <form method="POST" action="/add_suburl/{{ link_index }}">
+          <input type="text" name="sub_name" placeholder="Sub URL Name" required>
+          <input type="text" name="sub_url" placeholder="Sub URL Link" required>
+          <button type="submit">Add Sub URL</button>
+        </form>
+
+        <!-- Delete App -->
+        <a class="button" href="/delete_link/{{ link_index }}" style="display:block; margin-top:10px; text-align:center; background-color:#e67e22;">Delete App</a>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+
+</body>
+</html>

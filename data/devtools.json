@@ -1,0 +1,122 @@
+[
+    {
+        "name": "jenkins",
+        "logo": "static/logos/jenkins.png",
+        "suburls": [
+            {
+                "name": "control-d",
+                "url": "https://jenkins.ssppcontrold.zebra.engineering/"
+            },
+            {
+                "name": "control-p",
+                "url": "https://jenkins.ssppcontrolp.zebra.engineering/"
+            },
+            {
+                "name": "build-d",
+                "url": "https://jenkins.ssppbuildd.zebra.engineering/"
+            }
+        ]
+    },
+    {
+        "name": "jira",
+        "logo": "static/logos/jira.png",
+        "suburls": [
+            {
+                "name": "jira",
+                "url": "https://jira.zebra.com/secure/Dashboard.jspa"
+            }
+        ]
+    },
+    {
+        "name": "zconnect",
+        "logo": "static/logos/zconnect.png",
+        "suburls": [
+            {
+                "name": "sharepoint",
+                "url": "https://zebra.sharepoint.com/"
+            },
+            {
+                "name": "service now ticket",
+                "url": "https://zebra.service-now.com/sp?id=sc_cat_item&sys_id=47e289cd0f6fc600df9ce64be1050e6a"
+            },
+            {
+                "name": "HCM portal",
+                "url": "https://ejat.login.us6.oraclecloud.com/oam/server/obrareq.cgi?encquery%3D8Xw6IhVcd1RIv%2FEDQdqPLetNLoKEYMvv%2F691iRKynT%2BB%2FdFG8KDoF4snt6gg7xXq8v%2F23ApEvs3xkKigO2l73ydeKMfR69KWu7leJTpUPksRA7sCDRP3xw4dSZwnB0OevnClELonNXsI8feuDJjfR2vrmSmD9YzYDArz%2BAwXbFVqXYb3Tjmz2fv2cfFWPCutSdRsGBnCzuiSzjpxq28yD8BH7I7FFTCtmANVHkGDxHX8LdepNFK2LWGKe2Qv2ch9nOsS%2Fnc9njok6he%2B8CtqLMAYB4zJNOtVYMgWoimD0IWog5Aurkwd4SsymirTFEBOOWxlO7BZqA6olLK7vTg5cV5tLoyRsWeNl4CCdJltA3I8seExq4JCHrWyPyLkqMhOzCYnA9kG7bcrXXElAxDzE%2FC79hQG0%2FiHz%2FzDsHtNBQ3HO9OTNMN2BrdmRprpop%2By%2BTzKlefRNtafn4mQL0%2BBUlOCkpEtHUwwuxYge1OWompytXZlfbVAeN3y55kGJ4Ea9Qrzzt5EMnHLlRRat5JnCP1J%2Bjyjulw6gUU%2BgzLkxAeypvnO2H0TFKiksWiYF6L1BJHwE0jy9fJHwZCxpc9wYW1kkHKJ8gIESmLckzMtMVUk0jNTTq3ehpOg2f1rHxVh77DKBHyO2swmZLV5W3KLeGeMDm%2FE31sOQFYuwRYNsXhoHlIU%2Bu28vfIP8KJjBvHOBqu63WxZfuRIFop671Gu82qdjgEMTKOGE3lhLadW9VVTQiMdkNh9habboqzg5l50mTs28MYAQ4e%2Fqwm1ZSfYQidfAGnTAtouzQwqldPbvQAU5OQ4SO1QLwT4mTnpghIW7fRYjkPY21gl6v0JXi9iNq1mlBZ1K8ld0qsciPUkk00ySLADY95bv%2FSj73iP%2F70jcHCFn7vct4MxX7KCdloiKFag0dyvWIv5%2BolCUyp0pm9O8mHZLFSu4QkDzmQKX3VUUduehj5I5zc8gpIinHHKayfhferRBmsWWmh%2F4MeBO%2FW6tSFhiUHU5Cs3wbqS2ainvZ7FGvY22c2KcYFNFaV18SjFZYsjLgiLRVW7NGJi2phD00Awlm1rFIesR7lIFz5PBnhPd3eBC%2BbDxiwjtHfk61mm1Ee0iTdaWcl3YjOqlyzlhDWNXpoOJXdUdIZ0YBVeKkthtV8qbbEqUptFaTmU0eZ3vvfUA0wzVNJtIbh6L%2Fn40%2FrVVVFeH217PoI7UWIE914eE6ED4yZJJMsk0RpP0GiXr7VI%2FxZRHC9SXMzX3e0RDc%2Bgl2K%2FbbqdMRxJph8dw48Gjp4Hlvewn7UgmgwfnpRco5NSuTuDmhZcPf3uYwTHJYOoK9hB15kYFBj7NRxUY33D1mdgNFrTCL9vObLd%2Bv%2B55VuD8pSty5viFTfMVUwB60AixQi11sBWohC2VAdhqaEjKJJO1rov1HdWM8apGdx3%2F8DcbMrT2Gbsw7aQ4Rws0FMSxxSpOo2sFB87KoDLPLzO3LDUzc1VPkJ76vnZ%2B3yGe%2B7SCBMpsH0pO1ihQoS0Jx%2F7WMuNdh0V4ync1MrsD6ZG%2FS%2FTcCT0WCn0wd5AD9iSBCo4hibxrCxD5wpUh7I1BxEoYkCjSdR51BESwrYCQbpXCE%2BsrzHeFrUhb4GvNqgszrUF9XkXCnPglpwBZesb9RROdZtmXZgb1rYfLqCo%20agentid%3DOraFusionApp_11AG%20ver%3D1%20crmethod%3D2%26cksum%3Da62baa15ef113abf63e075da305847998e7063c4&ECID-Context=1.006Gf5LfllEBHBN6yJfd6G00Es800002Vw%3BkXjE"
+            },
+            {
+                "name": "HR reimbursement",
+                "url": "https://www.greythr.com/login/"
+            }
+        ]
+    },
+    {
+        "name": "databricks",
+        "logo": "static/logos/databricks.png",
+        "suburls": [
+            {
+                "name": "infra-cs-prod",
+                "url": "https://adb-8539666629721177.17.azuredatabricks.net/?o=8539666629721177"
+            },
+            {
+                "name": "infra-cs-stage",
+                "url": "https://adb-407443746661710.10.azuredatabricks.net/?o=407443746661710"
+            },
+            {
+                "name": "infra-cs-qa",
+                "url": "https://adb-6551646162176283.3.azuredatabricks.net/?o=6551646162176283"
+            },
+            {
+                "name": "infra-rd-prod",
+                "url": "https://adb-719099764196497.17.azuredatabricks.net/?o=719099764196497"
+            },
+            {
+                "name": "infra-rd-stage",
+                "url": "https://adb-3611783821775662.2.azuredatabricks.net/?o=3611783821775662"
+            },
+            {
+                "name": "infra-rd-qa",
+                "url": "https://adb-3967017561146774.14.azuredatabricks.net/?o=3967017561146774"
+            }
+        ]
+    },
+    {
+        "name": "github",
+        "logo": "static/logos/git.png",
+        "suburls": [
+            {
+                "name": "jenkins-shared-libs",
+                "url": "https://github.com/zebratechnologies/phoenix-jenkins-shared-libs"
+            },
+            {
+                "name": "sws-tf-modules",
+                "url": "https://github.com/zebratechnologies/sws-tf-modules"
+            },
+            {
+                "name": "phoenix-services",
+                "url": "https://github.com/zebratechnologies/phoenix-services"
+            },
+            {
+                "name": "zwc-phx-sync",
+                "url": "https://github.com/zebratechnologies/zwc-phx-sync"
+            },
+            {
+                "name": "antuit-esp_sas_eng_apps",
+                "url": "https://github.com/zebratechnologies/antuit-esp_sas_eng_apps"
+            },
+            {
+                "name": "antuit-esp_enterprise-saas-platform",
+                "url": "https://github.com/zebratechnologies/antuit-esp_enterprise-saas-platform"
+            }
+        ]
+    },
+    {
+        "name": "AWS-Antuit",
+        "logo": "static/logos/aws.png",
+        "suburls": []
+    },
+    {
+        "name": "VMs-Details",
+        "logo": "",
+        "suburls": []
+    }
+]
